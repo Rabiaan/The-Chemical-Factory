@@ -531,23 +531,26 @@
       return cut.replace(/[\s,;:.–—-]+$/, '');
     }
 
-    var metaDesc = clamp(p.description || p.subTitle, 155);
+    var metaDesc = clamp((p.subTitle || p.description || '') + ' Datasheet available.', 154);
+    if (metaDesc && !/[.!?]$/.test(metaDesc)) metaDesc += '.';
     var metaTitle = clamp(p.name + ' | ' + p.categoryLabel, 60);
     var pageLink = (window.TCF_SITE && window.TCF_SITE.url ? window.TCF_SITE.url.replace(/\/$/, '') : window.location.origin)
       + '/product-detail/' + encodeURIComponent(id);
-    var canonicalLink = document.head.querySelector('link[rel="canonical"]');
+    var imageAlt = p.name + ' - ' + p.categoryLabel;
 
     document.title = metaTitle;
-    if (canonicalLink) canonicalLink.setAttribute('href', pageLink);
     setMeta('name', 'description', metaDesc);
     setMeta('property', 'og:title', metaTitle);
     setMeta('property', 'og:description', metaDesc);
     setMeta('property', 'og:url', pageLink);
     setMeta('property', 'og:image', p.image);
+    setMeta('property', 'og:image:alt', imageAlt);
     setMeta('name', 'twitter:title', metaTitle);
     setMeta('name', 'twitter:description', metaDesc);
     setMeta('name', 'twitter:image', p.image);
+    setMeta('name', 'twitter:image:alt', imageAlt);
     window.TCF_CURRENT_PRODUCT = p;
+    window.TCF_PRODUCT_META_DESCRIPTION = metaDesc;
 
     /* Media column */
     var mainImg = $('#detail-img');

@@ -371,7 +371,6 @@
         areaType: '#area-type',
         system: '#system',
         sqft: '#sqft-value',
-        price: '#est-range',
         symptoms: '#insp-symptoms'
       });
 
@@ -391,14 +390,9 @@
         { label: 'Area type', value: data.areaType },
         { label: 'System', value: data.system },
         { label: 'Estimated area', value: data.sqft },
-        { label: 'Indicative range', value: data.price },
         { label: 'Observed symptoms', value: symptoms },
         { label: 'Project notes', value: data.notes, multiline: true }
       ]);
-
-      /* TODO(owner): the estimator figures are indicative only. Once real
-         per-system rates exist, replace the sqft*2.2 / sqft*3.8 maths in
-         main.js#initEstimator and mention the rate basis in the email body. */
 
       var payload = {
         form: 'quote',
@@ -411,7 +405,6 @@
         areaType: data.areaType,
         system: data.system,
         sqft: data.sqft,
-        price: data.price,
         symptoms: symptoms
       };
       var mailtoUrl = buildMailto(subject, body);

@@ -114,9 +114,9 @@ window.TCF_PRODUCTS = (function () {
       applicationGuidelines: [
         {
           title: 'Dispensing',
-          text: 'Chem 2k Inject Pro to the concrete mix at recommended dosage. For best result, introduce the '
-            + 'injection work, make sure to water or into freshly mixed concrete to ensure uniform dispersion. '
-            + 'Do not add directly to dry cement.'
+          text: 'Inject Chem 2k Inject Pro into dry or wet cracks, construction joints or voids until foam emerges '
+            + 'from the next drill hole or the crack surface. Only one product is needed on the jobsite, which '
+            + 'provides for easier calculation of required resin quantities.'
         },
         {
           title: 'Mixing',
@@ -217,7 +217,7 @@ window.TCF_PRODUCTS = (function () {
         { property: 'Flexural Strength', value: '7.6 N/mm\u00B2' },
         { property: 'Adhesive Strength', value: '2.5 N/mm\u00B2' },
         { property: 'Water Vapour Permeability', value: '86 \u2013 120' },
-        { property: 'Maximum Particle Size', value: '0.8 mm\u00B2' },
+        { property: 'Maximum Particle Size', value: '0.8 mm' },
         { property: 'Pot Life at 20\u00B0C', value: 'Approx. 1 hour' },
         { property: 'Pot Life at 40\u00B0C', value: 'Approx. 30 minutes' },
         { property: 'Packing', value: '16 kg double-pack consisting of 11 kg cementitious powder and 5 kg liquid polymer solution.' }
@@ -339,7 +339,7 @@ window.TCF_PRODUCTS = (function () {
         { property: 'Flexural Strength', value: '7.6 N/mm\u00B2' },
         { property: 'Adhesive Strength', value: '2.5 N/mm\u00B2' },
         { property: 'Water Vapour Permeability', value: '86 \u2013 120' },
-        { property: 'Maximum Particle Size', value: '0.8 mm\u00B2' },
+        { property: 'Maximum Particle Size', value: '0.8 mm' },
         { property: 'Pot Life at 20\u00B0C', value: 'Approx. 1 hour' },
         { property: 'Pot Life at 40\u00B0C', value: 'Approx. 30 minutes' },
         { property: 'Packaging', value: '20 kg double-pack: 15 kg powder + 5 kg liquid.' }
@@ -568,10 +568,6 @@ window.TCF_PRODUCTS = (function () {
         { property: 'Effect on Strength', value: 'Maintains or improves 28-day strength at proper dose' },
         { property: 'Compatibility', value: 'Compatible with plasticizers, superplasticizers, air-entrainers & pozzolans' },
         { property: 'Packaging', value: '250 kg Drum' }
-      ],
-      standards: [
-        'Meets the requirements of ASTM C494 Type B (Retarding Admixture).',
-        'Conforms to the intent of EN 934-2 (Set-retarding admixtures), when used as directed.'
       ],
       applicationGuidelines: [
         {
@@ -965,7 +961,6 @@ window.TCF_PRODUCTS = (function () {
         'CORROSION RESISTANT',
         'EASY APPLICATION',
         'STRONG WATERPROOFING',
-        'FAST & EFFECTIVE INJECTION',
         'LONG LASTING PROTECTION',
         'ENHANCED DURABILITY',
         'BETTER FINISH & PERFORMANCE'
@@ -1009,14 +1004,14 @@ window.TCF_PRODUCTS = (function () {
       ],
       applicationGuidelines: [
         {
-          title: 'Dispensing',
+          title: 'Product Overview',
           text: 'Chem PU Elasto is a high-performance polyurethane-based material designed for waterproofing, '
             + 'sealing and protection of concrete and construction surfaces. It provides excellent adhesion, '
             + 'flexibility and resistance to water penetration, making it suitable for roofs, terraces, concrete '
             + 'structures, joints and other areas exposed to moisture.'
         },
         {
-          title: 'Mixing',
+          title: 'Adhesion',
           text: 'Adheres to various substrates including concrete, cementitious substrates and bitumen sheets.'
         },
         {
@@ -1078,17 +1073,16 @@ window.TCF_PRODUCTS = (function () {
         'Long-lasting protection against harsh weather and UV exposure'
       ],
       description:
-        'CHEM PU ELASTO PRO is a high performance, single-component, cold-applied, moisture-triggered '
-        + 'aliphatic-aromatic polyurethane liquid waterproofing membrane. It forms a seamless, elastic and durable '
-        + 'coating that provides long-term protection to concrete and cementitious surfaces. Designed for superior '
-        + 'flexibility, weather resistance and chemical stability, it is ideal for both new and existing structures.',
+        'CHEM PU ELASTO PRO is a high performance, cold-applied, moisture-triggered aliphatic-aromatic polyurethane '
+        + 'liquid waterproofing membrane. It forms a seamless, elastic and durable coating that provides long-term '
+        + 'protection to concrete and cementitious surfaces. Designed for superior flexibility, weather resistance '
+        + 'and chemical stability, it is ideal for both new and existing structures.',
       keyFeatures: [
         'FAST DRYING',
         'EXCELLENT ADHESION',
         'CORROSION RESISTANT',
         'EASY APPLICATION',
         'STRONG WATERPROOFING',
-        'FAST & EFFECTIVE INJECTION',
         'LONG LASTING PROTECTION',
         'ENHANCED DURABILITY',
         'FASTER PLACEMENT',
@@ -1102,15 +1096,14 @@ window.TCF_PRODUCTS = (function () {
         'Concrete surface before coating'
       ],
       packaging: '20 kg Bucket',
-      coverage: 'Apply in 2-3 coats for best performance',
+      coverage: 'Approximately 1.5 - 2.0 kg/m² per mm of thickness',
       consumption: [
-        'Apply in 2-3 coats for best performance. Consumption depends on surface condition, porosity and '
-        + 'application method.'
+        'Approximately 1.5-2.0 kg/m² per mm of thickness, depending on surface condition, porosity and '
+        + 'application method. Apply in 2-3 coats for best performance.'
       ],
       guidance:
         'Ensure the surface is clean, dry and free from dust, oil or loose particles before application.',
       techData: [
-        { property: 'Chemical Base', value: 'Two-component polyurethane (Polyurethane resin + Hardener)' },
         { property: 'Form', value: 'Liquid' },
         { property: 'Typical Appearance', value: 'Smooth coating; standard colour as supplied' },
         { property: 'Density', value: 'Approx. 1.35 kg/L' },
@@ -1132,11 +1125,11 @@ window.TCF_PRODUCTS = (function () {
       ],
       applicationGuidelines: [
         {
-          title: 'Dispensing',
+          title: 'Application Method',
           text: 'Use brush or roller for even application.'
         },
         {
-          title: 'Mixing',
+          title: 'Adhesion',
           text: 'Adheres to various substrates including concrete, cementitious substrates and bitumen sheets.'
         },
         {
@@ -1408,7 +1401,6 @@ window.TCF_PRODUCTS = (function () {
         'CHEMICAL RESISTANCE',
         'EASY APPLICATION',
         'STRONG WATERPROOFING',
-        'FAST & EFFECTIVE INJECTION',
         'LONG LASTING PROTECTION',
         'ENHANCED DURABILITY',
         'FASTER PLACEMENT',
@@ -1447,25 +1439,18 @@ window.TCF_PRODUCTS = (function () {
         { property: 'Available Sizes', value: '5 \u00D7 20 mm; 10 \u00D7 20 mm' }
       ],
       standards: [
-        'Hydrophilic, re-swellable polymer waterstop conforming to the stated swell range of approx. 750-800% by volume.',
-        'Hardness value reproduced from the supplied reference (approx. 3.8 Shore A) \u2014 confirm against the '
-        + 'approved QC specification before issuing as a certified laboratory value.'
+        'Hydrophilic, re-swellable polymer waterstop conforming to the stated swell range of approx. 750-800% by volume.'
       ],
       applicationGuidelines: [
         {
-          title: 'Dispensing',
+          title: 'Product Type',
           text: 'Chem Swell (also called a hydrophilic waterstop or swell bar) is a pre-formed rubber or polymer '
             + 'strip used in construction to seal concrete joints and stop water leaks.'
         },
         {
-          title: 'Mixing',
-          text: 'To use waterproof cement or mortar correctly, clean and dampen the surface, mix the product with '
-            + 'the precise amount of water or additive, and apply at least two thin, alternating coats.'
-        },
-        {
           title: 'Uses',
-          text: 'Waterproofing membrane on exposed flat and pitched roofs, both for new construction and '
-            + 'refurbishment of old roofs.'
+          text: 'Concrete joints, water tanks and reservoirs, wastewater treatment structures, concrete pipes and '
+            + 'swimming pools.'
         },
         {
           title: 'Application',
@@ -1530,7 +1515,6 @@ window.TCF_PRODUCTS = (function () {
         'CHEMICAL RESISTANCE',
         'EASY APPLICATION',
         'STRONG WATERPROOFING',
-        'FAST & EFFECTIVE INJECTION',
         'LONG LASTING PROTECTION',
         'ENHANCED DURABILITY',
         'FASTER PLACEMENT',
@@ -1574,19 +1558,14 @@ window.TCF_PRODUCTS = (function () {
       ],
       applicationGuidelines: [
         {
-          title: 'Dispensing',
+          title: 'Product Type',
           text: 'Chem Swell Pro (also called a hydrophilic waterstop or swell bar) is a pre-formed rubber or '
             + 'polymer strip used in construction to seal concrete joints and stop water leaks.'
         },
         {
-          title: 'Mixing',
-          text: 'To use waterproof cement or mortar correctly, clean and dampen the surface, mix the product with '
-            + 'the precise amount of water or additive, and apply at least two thin, alternating coats.'
-        },
-        {
           title: 'Uses',
-          text: 'Waterproofing membrane on exposed flat and pitched roofs, both for new construction and '
-            + 'refurbishment of old roofs.'
+          text: 'Concrete joints, water tanks and reservoirs, wastewater treatment structures, concrete pipes and '
+            + 'swimming pools.'
         },
         {
           title: 'Application',
@@ -1640,8 +1619,8 @@ window.TCF_PRODUCTS = (function () {
       keyFeatures: ['ACTIVE LEAK SEALING', 'HIGH PENETRATION', 'FLEXIBLE & DURABLE', 'FAST REACTION TIME'],
       uses: ['Water leakage and concrete cracks', 'Tunnels and subways', 'Dams and basements', 'Bathroom expansion joints'],
       packaging: '10 kg bucket (7.5 L gross weight)',
-      coverage: 'Suitable for filling cracks under 0.4 mm',
-      consumption: ['Inject until foam emerges from the next hole or crack surface.'],
+      coverage: 'Approx. 0.1 gallon / gallon void (foam) \u2022 Approx. 1 gallon / gallon void (solid resin)',
+      consumption: ['Approx. 0.1 gallon / gallon void (foam)', 'Approx. 1 gallon / gallon void (solid resin)'],
       guidance: 'Patch large joints with polymer cement mortar before injection.',
       techData: [
         { property: 'Product Type', value: 'Single-component hydrophobic polyurethane injection grout' },
@@ -1692,8 +1671,8 @@ window.TCF_PRODUCTS = (function () {
       keyFeatures: ['HIGH FLOW', 'HIGH STRENGTH', 'EXCELLENT BOND', 'SPRAYABLE & NON-SAG'],
       uses: ['Structural concrete repair', 'Bonding masonry', 'Filling gaps and distributing weight', 'Repairing joints and absorbing movement'],
       packaging: '20 kg bag',
-      coverage: 'Not specified in the provided product information.',
-      consumption: ['Coverage is not specified in the provided product information.'],
+      coverage: 'Coverage is not stated in the datasheet.',
+      consumption: ['Coverage is not stated in the datasheet.'],
       guidance: 'Mechanically mix with a slow-speed drill for 3–4 minutes. Apply to a prepared, rough surface with at least a 5 mm profile, then cure properly.',
       techData: [
         { property: 'Product Type', value: 'One-component, fiber-reinforced thixotropic repair mortar' },
@@ -1747,7 +1726,8 @@ window.TCF_PRODUCTS = (function () {
         'Underground car parks, tunnels and subways'
       ],
       packaging: '100 Rft roll',
-      coverage: 'Install at the heart of concrete structures; use 5 specialized clips per meter.',
+      coverage: 'Supplied and calculated per running foot (RFT) or per meter to match the total linear span of '
+        + 'concrete joints, expansion gaps and perimeters.',
       consumption: ['Use 5 specialized clips per meter to fix the waterstop to reinforcement.'],
       guidance: 'Install at the heart of the concrete structure. Fix to reinforcement using specialized clips (5 per meter). Weld in a well-ventilated space.',
       techData: [
@@ -1851,8 +1831,8 @@ window.TCF_PRODUCTS = (function () {
       keyFeatures: ['HIGH-GLOSS FINISH', 'ABRASION RESISTANT', 'STRONG ADHESION', 'EASY TO MAINTAIN'],
       uses: ['Industrial and commercial concrete floors', 'Warehouses, workshops and garages', 'Paper mills and canneries', 'Wastewater treatment and farm buildings'],
       packaging: '16 kg box',
-      coverage: 'Not specified in the provided product information.',
-      consumption: ['Coverage is not specified in the provided product information.'],
+      coverage: 'Smooth-trowelled surface: approximately 10 m² per 2.5 kg pack (about 30–40 ft²/kg); rough-finish surface: approximately 25–35 ft²/kg.',
+      consumption: ['Smooth-trowelled surface: approximately 10 m² per 2.5 kg pack (about 30–40 ft²/kg).', 'Rough-finish surface: approximately 25–35 ft²/kg.'],
       guidance: 'Mix Parts A and B thoroughly by volume and let stand for 5 minutes. Apply by brush, roller or spray to a clean, dry substrate above 60°F (15.6°C).',
       techData: [
         { property: 'Product Type', value: 'Solvent-based two-component epoxy coating system' },
@@ -2039,7 +2019,7 @@ window.TCF_PRODUCTS = (function () {
         'Racking and light shelving',
         'Temporary or removable fixtures'
       ],
-      packaging: 'Kit (base + hardener)',
+      packaging: '1.5 L and 6 L kits (base + hardener)',
       coverage: 'Refer to the bar size and embedment depth table in the datasheet',
       consumption: [
         'Mix one kit at a time and use the entire kit within 15 minutes of mixing.',
@@ -2055,8 +2035,8 @@ window.TCF_PRODUCTS = (function () {
         { property: 'Coefficient of Thermal Expansion', value: 'ASTM C-531: 2.6×10⁻⁵ in./in. (4.5×10⁻⁵ mm)' },
         { property: 'Chemical Resistance', value: 'ASTM D-543: excellent resistance to most chemicals' },
         { property: 'Gel Time', value: 'ASTM D2471 at 86°F (30°C): 90 minutes' },
-        { property: 'Anchor Range', value: 'Bar sizes 12–40 mm; hole diameters 20–45 mm; yield 5.2–57.8 tons' },
-        { property: 'Packaging', value: 'Kit (base + hardener)' }
+        { property: 'Anchor Range', value: 'Bar sizes 12–40 mm; hole diameters 20–46 mm; yield 5.2–67.8 tons' },
+        { property: 'Packaging', value: '1.5 L and 6 L kits (base + hardener)' }
       ],
       standards: [
         'ASTM C-579 — compressive strength (2 in / 50 mm cubes)',

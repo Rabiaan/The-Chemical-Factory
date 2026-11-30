@@ -269,16 +269,10 @@
   function initEstimator() {
   var sqftSlider = $('#sqft-slider');
   var sqftValue = $('#sqft-value');
-  var estRange = $('#est-range');
 
   function updateEstimate() {
     var sqft = sqftSlider ? parseInt(sqftSlider.value, 10) : 1500;
     if (sqftValue) sqftValue.textContent = sqft.toLocaleString() + ' sq. ft.';
-    if (estRange) {
-      var low = Math.round(sqft * 2.2);
-      var high = Math.round(sqft * 3.8);
-      estRange.textContent = '$' + low.toLocaleString() + ' to $' + high.toLocaleString();
-    }
   }
   if (sqftSlider) {
     sqftSlider.addEventListener('input', updateEstimate);
@@ -741,7 +735,6 @@
     var timer = null;
     var delay = cfg.delay || 3200;
 
-    baseCards.forEach(function (c) { track.appendChild(c.cloneNode(true)); });
     baseCards.forEach(function (c) { track.appendChild(c.cloneNode(true)); });
 
     /* Track movement: GSAP when it is available and motion is allowed,

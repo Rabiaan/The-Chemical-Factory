@@ -25,9 +25,13 @@
   }
 
   function normalizeMeta() {
-    $$('link[rel="canonical"], meta[property="og:url"]').forEach(function (el) {
-      el.setAttribute('content', pageUrl());
-    });
+    var canonical = $('link[rel="canonical"]');
+    if (canonical) {
+      canonical.setAttribute('href', pageUrl());
+      canonical.removeAttribute('content');
+    }
+    var ogUrl = $('meta[property="og:url"]');
+    if (ogUrl) ogUrl.setAttribute('content', pageUrl());
     $$('meta[property="og:image"], meta[name="twitter:image"]').forEach(function (el) {
       el.setAttribute('content', abs(el.getAttribute('content')));
     });
@@ -48,22 +52,8 @@
       try { data = JSON.parse(script.textContent); } catch (err) { return; }
       if (!data || data['@type'] !== 'LocalBusiness') return;
 
-      data['@id'] = site + '/#business';
-      data.url = site + '/';
-      data.name = cfg.name;
-      data.image = abs(cfg.logo);
-      data.logo = abs(cfg.logo);
-      data.email = cfg.email;
-      data.telephone = cfg.phone;
-      data.currenciesAccepted = 'PKR';
-      data.priceRange = 'PKR';
-      data.openingHours = 'Mo-Sa 08:00-18:00';
       data.founder = { '@type': 'Person', name: 'Ubaid Ahmar', jobTitle: 'Chief Executive Officer' };
       data.areaServed = { '@type': 'Country', name: 'Pakistan' };
-      data.sameAs = [
-        'https://www.instagram.com/thechemicalfactory/',
-        'https://www.facebook.com/p/The-Chemical-Factory-61568350412428/'
-      ];
       data.hasMap = [
         'https://www.google.com/maps/search/?api=1&query=Plot+99-C+Jami+Commercial+DHA+Phase+7+Karachi',
         'https://www.google.com/maps/search/?api=1&query=Butt+Plaza+Broadway+Pak+Arab+Society+Lahore',
@@ -193,7 +183,7 @@
       '@type': 'Product',
       name: p.name,
       sku: p.id,
-      description: p.description,
+      description: window.TCF_PRODUCT_META_DESCRIPTION || p.description,
       category: p.categoryLabel,
       image: [abs(p.image)],
       url: pageUrl(),
