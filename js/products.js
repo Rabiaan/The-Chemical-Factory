@@ -36,7 +36,7 @@
   }
 
   function detailHref(id) {
-    return 'product-detail.html?id=' + encodeURIComponent(id);
+    return '/product-detail/' + encodeURIComponent(id);
   }
 
   function categoryName(id) {
@@ -498,12 +498,14 @@
     if (!p) {
       if (missing) missing.classList.remove('hidden');
       if (main) main.classList.add('hidden');
+      document.title = 'Product Not Found | The Chemical Factory';
+      setMeta('name', 'robots', 'noindex, follow');
       return;
     }
     if (missing) missing.classList.add('hidden');
     if (main) main.classList.remove('hidden');
 
-    /* One product-detail.html template serves all 14 products, so the per-product
+    /* One product-detail.html template serves every product, so the per-product
        SEO text is written into <head> at runtime. Crawlers that execute JS see
        product-specific metadata; the static tags in product-detail.html remain
        an accurate generic fallback. */
@@ -526,22 +528,26 @@
       var cut = str.slice(0, max - 1);
       var sp = cut.lastIndexOf(' ');
       if (sp > max * 0.6) cut = cut.slice(0, sp);
-      return cut.replace(/[\s,;:.–—-]+$/, '') + '…';
+      return cut.replace(/[\s,;:.–—-]+$/, '');
     }
 
-    /* Lead with the product range, then its name and one-line purpose. */
-    var lead = 'Construction chemicals and building products: ' + p.name + ' - ' + p.subTitle + '. ';
-    var metaDesc = clamp(lead + (p.description || ''), 155);
+    var metaDesc = clamp(p.description || p.subTitle, 155);
+    var metaTitle = clamp(p.name + ' | ' + p.categoryLabel, 60);
+    var pageLink = (window.TCF_SITE && window.TCF_SITE.url ? window.TCF_SITE.url.replace(/\/$/, '') : window.location.origin)
+      + '/product-detail/' + encodeURIComponent(id);
+    var canonicalLink = document.head.querySelector('link[rel="canonical"]');
 
-    var metaTitle = p.name + ' | Construction Chemicals & Building Products | THE CHEMICAL FACTORY';
     document.title = metaTitle;
+    if (canonicalLink) canonicalLink.setAttribute('href', pageLink);
     setMeta('name', 'description', metaDesc);
     setMeta('property', 'og:title', metaTitle);
     setMeta('property', 'og:description', metaDesc);
+    setMeta('property', 'og:url', pageLink);
     setMeta('property', 'og:image', p.image);
     setMeta('name', 'twitter:title', metaTitle);
     setMeta('name', 'twitter:description', metaDesc);
     setMeta('name', 'twitter:image', p.image);
+    window.TCF_CURRENT_PRODUCT = p;
 
     /* Media column */
     var mainImg = $('#detail-img');

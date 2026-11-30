@@ -2,11 +2,29 @@
 #
 # Live origin: https://the-chemical-factory.vercel.app
 #
-# Clean permalinks are the canonical URL form (see .htaccess + vercel.json):
+# Clean permalinks are the canonical URL form:
 #   /about  /products  /services  /product-detail/<product-id>
-# The .html and ?id= forms 301 to these, so they are not listed here.
+# The .html and ?id= forms redirect (308) to these, so they are not listed here.
 
 User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
 Allow: /
 
 # Product pages (/product-detail/<id>) are real, indexable pages.

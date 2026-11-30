@@ -52,14 +52,33 @@
      js/animations.js may register window.ModalFx to animate a panel in and
      out. It is optional: when nothing is registered the behaviour is exactly
      as before (class + aria + scroll lock, synchronously). */
+  var activeModal = null;
+  var lastFocused = null;
+  var FOCUSABLE = 'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+
+  function focusableIn(modal) {
+    return $$(FOCUSABLE, modal).filter(function (el) {
+      return el.getClientRects().length > 0 || el === document.activeElement;
+    });
+  }
+
+  function focusFirst(modal) {
+    var list = focusableIn(modal);
+    if (list.length) list[0].focus();
+  }
+
   function openModal(modal) {
     if (!modal) return;
+    if (activeModal && activeModal !== modal) finishModalClose(activeModal);
+    if (!activeModal) lastFocused = document.activeElement;
+    activeModal = modal;
     modal.classList.add('open');
     modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
     if (window.ModalFx && typeof window.ModalFx.open === 'function') {
       window.ModalFx.open(modal);
     }
+    setTimeout(function () { focusFirst(modal); }, 0);
   }
 
   function closeModal(modal) {
@@ -79,6 +98,11 @@
     modal.classList.remove('open');
     modal.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
+    if (activeModal === modal) {
+      activeModal = null;
+      if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+      lastFocused = null;
+    }
   }
 
   /* Publish the hide step so an animation module can run it at the end of
@@ -232,7 +256,7 @@
     }
 
     closeModal(quoteModal());
-    window.location.href = 'contact.html';
+    window.location.href = '/contact';
   }
 
   document.addEventListener('click', function (e) {
@@ -676,6 +700,12 @@
       if (card.hasAttribute('data-type')) openProjectMedia(card);
       else openProject(parseInt(card.getAttribute('data-index'), 10));
     });
+    card.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        card.click();
+      }
+    });
   });
 
   $$('.js-close-project').forEach(function (btn) {
@@ -878,7 +908,10 @@
     q.addEventListener('click', function () {
       var isOpen = item.classList.contains('is-open');
       faqItems.forEach(function (other, otherIdx) {
-        other.classList.toggle('is-open', !isOpen && otherIdx === idx);
+        var open = !isOpen && otherIdx === idx;
+        other.classList.toggle('is-open', open);
+        var button = $('.faq-item__q', other);
+        if (button) button.setAttribute('aria-expanded', open ? 'true' : 'false');
       });
     });
   });
@@ -992,6 +1025,23 @@
 
   /* ---------- Escape key closes modals ---------- */
   document.addEventListener('keydown', function (e) {
+    if (!activeModal) return;
+
+    if (e.key === 'Tab') {
+      var list = focusableIn(activeModal);
+      if (!list.length) return;
+      var first = list[0];
+      var last = list[list.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+      return;
+    }
+
     if (e.key === 'Escape') {
       closeModal(quoteModal());
       closeProjectModal();

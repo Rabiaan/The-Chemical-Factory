@@ -2,6 +2,7 @@
 <html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
+    <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src https://www.google.com https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
@@ -32,9 +33,9 @@
 
     <nav class="page-crumbs" aria-label="Breadcrumb">
       <ol class="page-crumbs__list">
-        <li class="page-crumbs__item"><a href="index.html">Home</a></li>
+        <li class="page-crumbs__item"><a href="/">Home</a></li>
         <li class="page-crumbs__sep" aria-hidden="true">/</li>
-        <li class="page-crumbs__item"><a href="products.html">Products</a></li>
+        <li class="page-crumbs__item"><a href="/products">Products</a></li>
         <li class="page-crumbs__sep" aria-hidden="true">/</li>
         <li class="page-crumbs__item" aria-current="page"><span id="crumb-product">Product</span></li>
       </ol>
@@ -54,7 +55,7 @@
             <h2 class="cta-band__title">Product Not Found</h2>
             <p class="cta-band__sub">The product you are looking for does not exist or may have been moved.</p>
             <div class="cta-band__actions">
-              <a href="products.html" class="btn-white"><span>Browse All Products</span></a>
+              <a href="/products" class="btn-white"><span>Browse All Products</span></a>
             </div>
           </div>
         </div>
@@ -74,7 +75,7 @@
             <div>
               <div class="detail-panel">
                 <div class="detail-cat" id="detail-cat"></div>
-                <h1 class="detail-title" id="detail-name"></h1>
+                <h1 class="detail-title" id="detail-name">Product Details</h1>
                 <p class="detail-sub" id="detail-subtitle"></p>
                 <p class="detail-desc" id="detail-desc"></p>
               </div>
@@ -84,7 +85,7 @@
                   <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.26.59 4.46 1.71 6.4L3.2 28.8l6.55-1.71a12.74 12.74 0 0 0 6.25 1.63c7.06 0 12.8-5.74 12.8-12.8 0-3.42-1.33-6.63-3.75-9.05a12.72 12.72 0 0 0-9.05-3.67zm7.48 18.28c-.31.88-1.83 1.71-2.52 1.77-.68.07-1.35.31-4.53-1.01-3.83-1.59-6.25-5.72-6.44-5.98-.19-.26-1.54-2.04-1.54-3.89s.98-2.76 1.32-3.14c.34-.38.75-.48 1-.48.25 0 .5.01.72.01.23.01.54-.09.85.65.31.76 1.06 2.62 1.15 2.81.1.19.16.42.03.68-.13.26-.19.42-.39.65-.19.23-.41.51-.58.68-.19.19-.39.4-.17.78.23.38 1.01 1.66 2.16 2.69 1.49 1.33 2.74 1.74 3.13 1.94.39.19.61.16.84-.1.23-.26.97-1.13 1.22-1.52.26-.39.52-.32.87-.19.36.13 2.26 1.07 2.65 1.26.39.19.64.29.74.45.09.16.09.94-.23 1.81z"/></svg>
                   <span>Inquire on WhatsApp</span>
                 </a>
-                <a href="contact.html" class="btn-outline" style="border-color: rgba(18, 20, 26, 0.2); color: var(--ink);">Request a Site Visit</a>
+                <a href="/contact" class="btn-outline" style="border-color: rgba(18, 20, 26, 0.2); color: var(--ink);">Request a Site Visit</a>
               </div>
             </div>
           </div>
@@ -197,15 +198,17 @@
     <div id="footer-root"></div>
     <div id="modal-root"></div>
 
-    <script src="js/vendor/gsap.min.js"></script>
-    <script src="js/vendor/ScrollTrigger.min.js"></script>
-    <script src="js/motion.js"></script>
-    <script src="js/icons.js"></script>
-    <script src="js/components.js"></script>
-    <script src="js/products-data.js"></script>
-    <script src="js/products.js"></script>
-    <script src="js/forms.js"></script>
-    <script src="js/main.js"></script>
-    <script src="js/animations.js"></script>
+    <script src="js/site-config.js" defer></script>
+    <script src="js/vendor/gsap.min.js" defer></script>
+    <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+    <script src="js/motion.js" defer></script>
+    <script src="js/icons.js" defer></script>
+    <script src="js/components.js" defer></script>
+    <script src="js/products-data.js" defer></script>
+    <script src="js/products.js" defer></script>
+    <script src="js/forms.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/animations.js" defer></script>
+    <script src="js/seo.js" defer></script>
   </body>
 </html>

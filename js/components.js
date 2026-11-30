@@ -13,14 +13,14 @@
   }
 
   var NAV_ITEMS = [
-    { page: 'home', href: 'index.html', label: 'Home' },
-    { page: 'about', href: 'about.html', label: 'About' },
-    { page: 'services', href: 'services.html', label: 'Services' },
-    { page: 'products', href: 'products.html', label: 'Products' },
-    { page: 'datasheets', href: 'datasheets.html', label: 'Datasheets' },
-    { page: 'clients', href: 'clients.html', label: 'Clients' },
-    { page: 'projects', href: 'projects.html', label: 'Projects' },
-    { page: 'contact', href: 'contact.html', label: 'Contact' }
+    { page: 'home', href: '/', label: 'Home' },
+    { page: 'about', href: '/about', label: 'About' },
+    { page: 'services', href: '/services', label: 'Services' },
+    { page: 'products', href: '/products', label: 'Products' },
+    { page: 'datasheets', href: '/datasheets', label: 'Datasheets' },
+    { page: 'clients', href: '/clients', label: 'Clients' },
+    { page: 'projects', href: '/projects', label: 'Projects' },
+    { page: 'contact', href: '/contact', label: 'Contact' }
   ];
 
   /* Only real, verified profile URLs are listed here.
@@ -48,7 +48,7 @@
   var NAVBAR =
     '<header id="navbar" class="navbar">'
     + '<div class="navbar__inner">'
-    + '<a href="index.html" class="brand-link" aria-label="The Chemical Factory - Home">'
+    + '<a href="/" class="brand-link" aria-label="The Chemical Factory - Home">'
     + '<span class="brand-pill"><img src="images/fav-log.webp" alt="The Chemical Factory" class="logo__img"></span>'
     + '</a>'
     + '<nav class="nav-pill">' + navLinks(false) + '</nav>'
@@ -58,7 +58,7 @@
     + '<span class="btn-nav-cta__circle">' + ic('arrow-right') + '</span>'
     + '</button>'
     + '</div>'
-    + '<button type="button" id="mobile-menu-btn" class="mobile-toggle" aria-label="Toggle navigation" aria-expanded="false">'
+    + '<button type="button" id="mobile-menu-btn" class="mobile-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-menu">'
     + '<svg id="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>'
     + '<svg id="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>'
     + '</button>'
@@ -77,7 +77,7 @@
     + '<div class="tcf-footer__inner">'
     + '<div class="tcf-footer__top">'
     + '<div class="tcf-footer__brand">'
-    + '<a href="index.html" class="tcf-footer__logo" aria-label="The Chemical Factory home">'
+    + '<a href="/" class="tcf-footer__logo" aria-label="The Chemical Factory home">'
     + '<img src="images/fav-log.webp" alt="" width="44" height="44" loading="lazy" decoding="async">'
     + '<span>THE CHEMICAL FACTORY</span>'
     + '</a>'
@@ -96,14 +96,14 @@
     + '<nav class="tcf-footer__col" aria-label="Footer">'
     + '<h3 class="tcf-footer__title">Explore</h3>'
     + '<ul class="tcf-footer__links">'
-    + '<li><a href="index.html">Home</a></li>'
-    + '<li><a href="products.html">Products</a></li>'
-    + '<li><a href="projects.html">Projects</a></li>'
-    + '<li><a href="clients.html">Clients</a></li>'
-    + '<li><a href="datasheets.html">Datasheets</a></li>'
-    + '<li><a href="services.html">Services</a></li>'
-    + '<li><a href="about.html">About</a></li>'
-    + '<li><a href="contact.html">Contact</a></li>'
+    + '<li><a href="/">Home</a></li>'
+    + '<li><a href="/products">Products</a></li>'
+    + '<li><a href="/projects">Projects</a></li>'
+    + '<li><a href="/clients">Clients</a></li>'
+    + '<li><a href="/datasheets">Datasheets</a></li>'
+    + '<li><a href="/services">Services</a></li>'
+    + '<li><a href="/about">About</a></li>'
+    + '<li><a href="/contact">Contact</a></li>'
     + '</ul>'
     + '</nav>'
     + '<div class="tcf-footer__col">'
@@ -118,7 +118,7 @@
     + '<span><a href="mailto:dechemicalfactory@gmail.com">dechemicalfactory@gmail.com</a></span>'
     + '</li>'
     + '</ul>'
-    + '<a href="contact.html" class="tcf-footer__cta">Request a Quote'
+    + '<a href="/contact" class="tcf-footer__cta">Request a Quote'
     + '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>'
     + '</a>'
     + '</div>'
@@ -149,21 +149,21 @@
     + '<div class="tcf-footer__bottom">'
     + '<p>&copy; <span id="year">2026</span> THE CHEMICAL FACTORY. All rights reserved. Built to Dominate.<br>Built by <a href="https://frame-gen.com" target="_blank" rel="noopener noreferrer">Framegen</a></p>'
     + '<ul class="tcf-footer__legal">'
-    + '<li><a href="privacy.html">Privacy Policy</a></li>'
-    + '<li><a href="terms.html">Terms &amp; Conditions</a></li>'
-    + '<li><a href="cookie.html">Cookie Policy</a></li>'
+    + '<li><a href="/privacy">Privacy Policy</a></li>'
+    + '<li><a href="/terms">Terms &amp; Conditions</a></li>'
+    + '<li><a href="/cookie">Cookie Policy</a></li>'
     + '</ul>'
     + '</div>'
     + '</div>'
     + '</footer>';
 
   var QUOTE_MODAL =
-    '<div id="quote-modal" class="lightbox" aria-hidden="true">'
+    '<div id="quote-modal" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="quote-modal-title" aria-hidden="true">'
     + '<div class="quote-modal">'
     + '<div class="modal-header">'
     + '<div>'
     + '<span class="modal-header__eyebrow">Free Site Inspection &amp; Estimate</span>'
-    + '<h3 class="modal-header__title">Request a Quote</h3>'
+    + '<h3 id="quote-modal-title" class="modal-header__title">Request a Quote</h3>'
     + '</div>'
     + '<button type="button" class="modal-close js-close-quote" aria-label="Close modal">'
     + '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>'

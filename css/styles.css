@@ -3772,3 +3772,5 @@ html.js-hero-slider .hero__slider-dots {
   .ivid__play::after { animation: none; }
   .ivid__play, .ivid__bar { transition: none; }
 }
+
+.project-card[role="button"]:focus-visible { outline: 3px solid var(--v-burgundy-dark); outline-offset: 3px; }

@@ -1,7 +1,7 @@
 {
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/product-detail/:id", "destination": "/product-detail.html?id=:id" },
+    { "source": "/product-detail/:id", "destination": "/product-detail?id=:id" },
     { "source": "/product-detail", "destination": "/product-detail.html" }
   ],
   "headers": [
@@ -31,6 +31,15 @@
         {
           "key": "Permissions-Policy",
           "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    },
+    {
+      "source": "/(.*).(js|css|webp|png|jpg|jpeg|svg|ico|woff2|mp4|pdf)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800, stale-while-revalidate=86400"
         }
       ]
     },
