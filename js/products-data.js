@@ -422,8 +422,8 @@ window.TCF_PRODUCTS = (function () {
       description:
         'ChemAdd Retard Max is engineered to deliver precise control over concrete setting time. This chloride-free '
         + 'liquid retarder delays initial set while fully preserving both early and long-term strength. Ensures '
-        + 'superior slump retention and finishability in challenging conditions \u2014 including high temperatures, '
-        + 'long haul distances, intricate pours, and mass concrete \u2014 achieving confident placement and a flawless '
+        + 'superior slump retention and finishability in challenging conditions, including high temperatures, '
+        + 'long haul distances, intricate pours and mass concrete. This achieves confident placement and a flawless '
         + 'finish, with reduced risk of cold joints and plastic shrinkage cracks.',
       keyFeatures: [
         'WATER REDUCTION',
@@ -445,7 +445,7 @@ window.TCF_PRODUCTS = (function () {
       coverage: 'Dosage: 0.20 - 0.80% by weight of cement (bwoc)',
       consumption: [
         'Normal dosage: 0.20 - 0.60 litres per 100 kg of cement (bwoc)',
-        'High retardation / hot weather: up to 0.80 litres per 100 kg of cement (bwoc) \u2014 site trials recommended'
+        'High retardation / hot weather: up to 0.80 litres per 100 kg of cement (bwoc). Site trials recommended.'
       ],
       guidance:
         'Add the admixture to the mixing water or freshly mixed concrete. Do not add directly to dry cement. '
@@ -530,8 +530,8 @@ window.TCF_PRODUCTS = (function () {
       ],
       description:
         'ChemAdd SP Pro is a high-performance polycarboxylate superplasticizer that gives superior flow with less '
-        + 'water. Achieve stronger, denser concrete with better slump retention, easy pumping, and smooth finish \u2014 '
-        + 'no segregation, no bleeding. Perfect for precast and ready-mix concrete where speed and quality matter.',
+        + 'water. Achieve stronger, denser concrete with better slump retention, easy pumping, and a smooth finish '
+        + 'with no segregation or bleeding. Perfect for precast and ready-mix concrete where speed and quality matter.',
       keyFeatures: [
         'WATER REDUCTION',
         'HIGHER STRENGTH',
@@ -552,7 +552,7 @@ window.TCF_PRODUCTS = (function () {
       coverage: 'Dosage: 0.20 - 0.80% by weight of cement (bwoc)',
       consumption: [
         'Normal dosage: 0.20 - 0.60 litres per 100 kg of cement (bwoc)',
-        'High retardation / hot weather: up to 0.80 litres per 100 kg of cement (bwoc) \u2014 site trials recommended'
+        'High retardation / hot weather: up to 0.80 litres per 100 kg of cement (bwoc). Site trials recommended.'
       ],
       guidance:
         'Add the admixture to the mixing water or freshly mixed concrete. Do not add directly to dry cement. '
@@ -1269,7 +1269,7 @@ window.TCF_PRODUCTS = (function () {
     {
       id: 'chem-styro-bond-pro',
       name: 'CHEM STYRO BOND PRO',
-      subTitle: 'Advanced Styrene-Butadiene Rubber (SBR) Latex \u2014 Cementitious Bonding & Modification',
+      subTitle: 'Advanced Styrene-Butadiene Rubber (SBR) Latex: Cementitious Bonding & Modification',
       category: 'bonding',
       categoryLabel: 'Bonding & Polymer Modification',
       image: ASSETS + 'Chem-Styro-Bond-Pro.webp',
@@ -1396,15 +1396,11 @@ window.TCF_PRODUCTS = (function () {
         + 'expands substantially and forms a swelling seal within the joint, accommodating repeated wet/dry cycles '
         + 'through controlled swelling and shrinking.',
       keyFeatures: [
-        'FAST SWELLING',
         'EXCELLENT WATER SEALING',
         'CHEMICAL RESISTANCE',
-        'EASY APPLICATION',
         'STRONG WATERPROOFING',
         'LONG LASTING PROTECTION',
-        'ENHANCED DURABILITY',
-        'FASTER PLACEMENT',
-        'BETTER FINISH & PERFORMANCE'
+        'ENHANCED DURABILITY'
       ],
       uses: [
         'Sewerage treatment',
@@ -1414,12 +1410,12 @@ window.TCF_PRODUCTS = (function () {
         'Swimming pools'
       ],
       packaging: '10 m roll / carton',
-      coverage: 'Rectangle and box profile \u2014 5 \u00D7 20 mm; 10 \u00D7 20 mm',
+      coverage: 'Rectangle and box profile: 5 \u00D7 20 mm; 10 \u00D7 20 mm',
       consumption: [
-        'A swell bar, also known as a hydrophilic waterstop, usually runs the whole length of a concrete joint and '
-        + 'comes in rolls that are 5 to 40 meters long.',
-        'A hydrophilic swell bar is a flexible waterstop strip used in construction joints to block water leaks by '
-        + 'expanding when wet.'
+        'CHEM SWELL is supplied in 10 m rolls. Run the profile continuously along the full length of the concrete '
+        + 'joint and cut to length at corners and terminations.',
+        'Form a notch or recess where needed, choose a profile size that gives adequate compression at the joint, '
+        + 'and fix the strip with an appropriate mounting cement or permanently elastic sealant.'
       ],
       guidance:
         'To seal precast concrete elements, create a notch or recess where necessary. Choose a profile size so that '
@@ -1430,7 +1426,6 @@ window.TCF_PRODUCTS = (function () {
         { property: 'Density', value: 'Approx. 1.0 g/cm\u00B3' },
         { property: 'Colour', value: 'Blue; other colours may be available on request' },
         { property: 'Swelling Retardation', value: 'Yes' },
-        { property: 'Hardness', value: 'Approx. 3.8 Shore A' },
         { property: 'Tensile Strength', value: 'Approx. 1.5 \u2013 2.1 MPa' },
         { property: 'Elongation', value: 'Approx. 490 \u2013 770%' },
         { property: 'Hydrostatic Pressure', value: 'Approx. > 50 m (5 bar)' },
@@ -1444,8 +1439,8 @@ window.TCF_PRODUCTS = (function () {
       applicationGuidelines: [
         {
           title: 'Product Type',
-          text: 'Chem Swell (also called a hydrophilic waterstop or swell bar) is a pre-formed rubber or polymer '
-            + 'strip used in construction to seal concrete joints and stop water leaks.'
+          text: 'Chem Swell is a pre-formed, profiled hydrophilic polymer waterstop used to seal construction and '
+            + 'structural joints against water ingress.'
         },
         {
           title: 'Uses',
@@ -1476,7 +1471,7 @@ window.TCF_PRODUCTS = (function () {
       importantInfo: [
         { label: 'Supplied In', value: '10 m roll / carton; other packing may be available' },
         { label: 'Storage', value: 'Cool, protected and dry; avoid direct sunlight and excessive humidity' },
-        { label: 'Shelf Life', value: 'Store as recommended \u2014 refer to datasheet' },
+        { label: 'Shelf Life', value: 'Store as recommended; refer to datasheet' },
         { label: 'Hazard Class', value: 'Non-hazardous goods.' }
       ]
     },
@@ -1528,7 +1523,7 @@ window.TCF_PRODUCTS = (function () {
         'Swimming pools'
       ],
       packaging: '5 \u00D7 20 mm, 10 \u00D7 20 mm',
-      coverage: 'Rectangle and box profile \u2014 5 \u00D7 20 mm; 10 \u00D7 20 mm',
+      coverage: 'Rectangle and box profile: 5 \u00D7 20 mm; 10 \u00D7 20 mm',
       consumption: [
         'A swell bar, also known as a hydrophilic waterstop, usually runs the whole length of a concrete joint and '
         + 'comes in rolls that are 5 to 40 meters long.',
@@ -2039,10 +2034,10 @@ window.TCF_PRODUCTS = (function () {
         { property: 'Packaging', value: '1.5 L and 6 L kits (base + hardener)' }
       ],
       standards: [
-        'ASTM C-579 — compressive strength (2 in / 50 mm cubes)',
-        'ASTM C-531 — coefficient of thermal expansion',
-        'ASTM D-543 — chemical resistance',
-        'ASTM D2471 — gel time'
+        'ASTM C-579: compressive strength (2 in / 50 mm cubes)',
+        'ASTM C-531: coefficient of thermal expansion',
+        'ASTM D-543: chemical resistance',
+        'ASTM D2471: gel time'
       ],
       applicationGuidelines: [
         { title: 'Surface Preparation & Mixing', text: 'All contacted surfaces must be free of oil, grease or contamination. Remove loose concrete to provide a solid foundation. Add the hardener to the base and mix for 3–5 minutes until the colour is an even, streak-free grey.' },

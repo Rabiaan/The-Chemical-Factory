@@ -1,4 +1,5 @@
 the-chemical-factory.zip
+*.zip
 
 # Local secrets and Vercel metadata.
 .env

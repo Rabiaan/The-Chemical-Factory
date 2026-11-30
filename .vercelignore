@@ -10,6 +10,7 @@ node_modules
 
 # Local-only archive and scratch files.
 the-chemical-factory.zip
+*.zip
 .kilo
 fix_pre.py
 fix_preloader.js

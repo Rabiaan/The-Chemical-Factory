@@ -568,7 +568,7 @@
     }
     setHtml('#detail-chips', [
       { label: 'Packaging', value: p.packaging },
-      { label: 'Shelf Life', value: (p.importantInfo || []).filter(function (i) { return /shelf life/i.test(i.label); }).map(function (i) { return i.value; })[0] || '\u2014' },
+      { label: 'Shelf Life', value: (p.importantInfo || []).filter(function (i) { return /shelf life/i.test(i.label); }).map(function (i) { return i.value; })[0] || 'Not stated' },
       { label: 'Datasheet', value: datasheetMeta(p) }
     ].map(function (c) {
       return '<div class="detail-chip"><span>' + esc(c.label) + '</span><strong>' + esc(c.value) + '</strong></div>';
@@ -585,7 +585,7 @@
     setHtml('#detail-facts', [
       { label: 'Theoretical Coverage', value: p.coverage },
       { label: 'Packaging', value: p.packaging },
-      { label: 'Hazard Class', value: ((p.importantInfo || []).filter(function (i) { return /hazard/i.test(i.label); })[0] || {}).value || '\u2014' },
+      { label: 'Hazard Class', value: ((p.importantInfo || []).filter(function (i) { return /hazard/i.test(i.label); })[0] || {}).value || 'Not stated' },
       { label: 'Datasheet', value: '' }
     ].map(function (f) {
       if (f.label === 'Datasheet') {
@@ -765,7 +765,7 @@
       el.className = 'toast';
       document.body.appendChild(el);
     }
-    el.textContent = 'Datasheet download started \u2014 check your downloads folder';
+    el.textContent = 'Datasheet download started. Check your downloads folder.';
     el.classList.add('is-show');
     clearTimeout(downloadToastTimer);
     downloadToastTimer = setTimeout(function () {

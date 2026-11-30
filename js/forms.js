@@ -67,7 +67,7 @@
         var s = trim(v);
         if (!s) return 'Please enter your phone number.';
         if (s.length > MAX.phone) return 'Phone number looks too long.';
-        if (!RE_PHONE.test(s)) return 'Use digits, spaces and + only (e.g. +923043600297).';
+        if (!RE_PHONE.test(s)) return 'Use digits, spaces and + only (e.g. +92 304 3600297).';
         var d = countDigits(s);
         if (d < 7 || d > 15) return 'Phone number must contain 7 to 15 digits.';
         return '';
