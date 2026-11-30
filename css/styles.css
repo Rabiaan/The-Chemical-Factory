@@ -1013,7 +1013,7 @@ html.js-hero-slider .hero__slider-dots {
 .about__img-secondary {
   display: none;
   position: absolute;
-  top: -2rem;
+  top: 0.5rem;
   right: -1rem;
   width: 50%;
   border-radius: 1rem;
