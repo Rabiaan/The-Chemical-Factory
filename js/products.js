@@ -531,7 +531,12 @@
       return cut.replace(/[\s,;:.–—-]+$/, '');
     }
 
-    var metaDesc = clamp((p.subTitle || p.description || '') + ' Datasheet available.', 154);
+    function stripTrailingPunctuation(str) {
+      return String(str || '').replace(/\s+/g, ' ').trim().replace(/[\s,;:.!?–—-]+$/, '').trim();
+    }
+
+    var descBase = stripTrailingPunctuation(p.subTitle || p.description || '');
+    var metaDesc = clamp(descBase ? descBase + '. Datasheet available.' : 'Datasheet available.', 154);
     if (metaDesc && !/[.!?]$/.test(metaDesc)) metaDesc += '.';
     var metaTitle = clamp(p.name + ' | ' + p.categoryLabel, 60);
     var pageLink = (window.TCF_SITE && window.TCF_SITE.url ? window.TCF_SITE.url.replace(/\/$/, '') : window.location.origin)
